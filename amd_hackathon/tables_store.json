@@ -1,0 +1,326 @@
+[
+    {
+        "table_id": "table_388c58a6",
+        "page": 2,
+        "linked_image_path": "images/page2_img0.png",
+        "headers": [
+            "1",
+            "ODU AC power output"
+        ],
+        "data": [
+            [
+                "1",
+                "ODU AC power output"
+            ],
+            [
+                "2",
+                "Fuse"
+            ],
+            [
+                "3",
+                "Transformer out"
+            ],
+            [
+                "4",
+                "IDU AC power input"
+            ],
+            [
+                "5",
+                "AC motor driver"
+            ],
+            [
+                "6",
+                "IDU/ODU wiring connection-\nN connector"
+            ],
+            [
+                "7",
+                "Power supply-N connector"
+            ],
+            [
+                "8",
+                "Anion connector"
+            ],
+            [
+                "9",
+                "IDU/ODU communication\nwiring"
+            ],
+            [
+                "10",
+                "Up-Down swing connector"
+            ],
+            [
+                "11",
+                "Left-Right swing connector"
+            ],
+            [
+                "12",
+                "Display"
+            ],
+            [
+                "13",
+                "Emergency button"
+            ],
+            [
+                "14",
+                "AC Motor feedback"
+            ],
+            [
+                "15",
+                "Temperature sensor\nconnector"
+            ],
+            [
+                "16",
+                "WIFI connector"
+            ]
+        ],
+        "searchable_text": "1 ODU AC power output | 2 Fuse | 3 Transformer out | 4 IDU AC power input | 5 AC motor driver | 6 IDU/ODU wiring connection-\nN connector | 7 Power supply-N connector | 8 Anion connector | 9 IDU/ODU communication\nwiring | 10 Up-Down swing connector | 11 Left-Right swing connector | 12 Display | 13 Emergency button | 14 AC Motor feedback | 15 Temperature sensor\nconnector | 16 WIFI connector"
+    },
+    {
+        "table_id": "table_c90e267a",
+        "page": 2,
+        "linked_image_path": "images/page2_img1.png",
+        "headers": [
+            "1",
+            "ODU AC power output"
+        ],
+        "data": [
+            [
+                "1",
+                "ODU AC power output"
+            ],
+            [
+                "2",
+                "Fuse"
+            ],
+            [
+                "3",
+                "ODU AC power input"
+            ],
+            [
+                "4",
+                "DC fan motor connection"
+            ],
+            [
+                "5",
+                "IDU/ODU wiring connection --N\nconnector"
+            ],
+            [
+                "6",
+                "Power supply --N connector"
+            ],
+            [
+                "7",
+                "Anion connector"
+            ],
+            [
+                "8",
+                "IDU/ODU communication wiring"
+            ],
+            [
+                "9",
+                "Left-Right swing connector"
+            ],
+            [
+                "10",
+                "Up-Down swing connector"
+            ],
+            [
+                "11",
+                "Display"
+            ],
+            [
+                "12",
+                "Emergency button"
+            ],
+            [
+                "13",
+                "Temperature sensor connection"
+            ],
+            [
+                "14",
+                "WIFI connection"
+            ]
+        ],
+        "searchable_text": "1 ODU AC power output | 2 Fuse | 3 ODU AC power input | 4 DC fan motor connection | 5 IDU/ODU wiring connection --N\nconnector | 6 Power supply --N connector | 7 Anion connector | 8 IDU/ODU communication wiring | 9 Left-Right swing connector | 10 Up-Down swing connector | 11 Display | 12 Emergency button | 13 Temperature sensor connection | 14 WIFI connection"
+    },
+    {
+        "table_id": "table_129ae56d",
+        "page": 3,
+        "linked_image_path": "images/page3_img0.png",
+        "headers": [
+            "1",
+            "ODU AC power output"
+        ],
+        "data": [
+            [
+                "1",
+                "ODU AC power output"
+            ],
+            [
+                "2",
+                "Fuse"
+            ],
+            [
+                "3",
+                "ODU AC power input"
+            ],
+            [
+                "4",
+                "AC motor driver"
+            ],
+            [
+                "5",
+                "IDU/ODU wiring connection-N\nconnector"
+            ],
+            [
+                "6",
+                "Power supply-N connector"
+            ],
+            [
+                "7",
+                "Left-Right swing connector"
+            ],
+            [
+                "8",
+                "Up-Down swing connector"
+            ],
+            [
+                "9",
+                "AC Motor feedback"
+            ],
+            [
+                "10",
+                "Display"
+            ],
+            [
+                "11",
+                "Emergency button"
+            ],
+            [
+                "12",
+                "Temperature sensor connector"
+            ],
+            [
+                "13",
+                "Trans former IN"
+            ],
+            [
+                "14",
+                "Trans former OUT"
+            ],
+            [
+                "15",
+                "Anion connrctor"
+            ],
+            [
+                "",
+                ""
+            ]
+        ],
+        "searchable_text": "1 ODU AC power output | 2 Fuse | 3 ODU AC power input | 4 AC motor driver | 5 IDU/ODU wiring connection-N\nconnector | 6 Power supply-N connector | 7 Left-Right swing connector | 8 Up-Down swing connector | 9 AC Motor feedback | 10 Display | 11 Emergency button | 12 Temperature sensor connector | 13 Trans former IN | 14 Trans former OUT | 15 Anion connrctor | "
+    },
+    {
+        "table_id": "table_37882086",
+        "page": 3,
+        "linked_image_path": "images/page3_img0.png",
+        "headers": [
+            "1",
+            "Trans former IN"
+        ],
+        "data": [
+            [
+                "1",
+                "Trans former IN"
+            ],
+            [
+                "2",
+                "ODU AC power output"
+            ],
+            [
+                "3",
+                "Fuse"
+            ],
+            [
+                "4",
+                "ODU AC power input"
+            ],
+            [
+                "5",
+                "AC motor driver"
+            ],
+            [
+                "6",
+                "IDU/ODU wiring connection-\nN connector"
+            ],
+            [
+                "7",
+                "Power supply-N connector"
+            ],
+            [
+                "8",
+                "Left-Right swing connector"
+            ],
+            [
+                "9",
+                "Up-Down swing connector"
+            ],
+            [
+                "10",
+                "AC Motor feedback"
+            ],
+            [
+                "11",
+                "Display"
+            ],
+            [
+                "12",
+                "Emergency button"
+            ],
+            [
+                "13",
+                "Temperature sensor\nconnector"
+            ],
+            [
+                "14",
+                "WIFI connection"
+            ],
+            [
+                "15",
+                "Trans former OUT"
+            ],
+            [
+                "16",
+                "Anion connrctor"
+            ]
+        ],
+        "searchable_text": "1 Trans former IN | 2 ODU AC power output | 3 Fuse | 4 ODU AC power input | 5 AC motor driver | 6 IDU/ODU wiring connection-\nN connector | 7 Power supply-N connector | 8 Left-Right swing connector | 9 Up-Down swing connector | 10 AC Motor feedback | 11 Display | 12 Emergency button | 13 Temperature sensor\nconnector | 14 WIFI connection | 15 Trans former OUT | 16 Anion connrctor"
+    },
+    {
+        "table_id": "table_1a194615",
+        "page": 4,
+        "linked_image_path": null,
+        "headers": [
+            "Mode",
+            "\u0394t=RT-ST"
+        ],
+        "data": [
+            [
+                "Mode",
+                "\u0394t=RT-ST"
+            ],
+            [
+                "COOLING",
+                "\u0394t >1\u2103"
+            ],
+            [
+                "FAN",
+                "-1\u2103\u2264\u0394t\u2264 1\u2103"
+            ],
+            [
+                "HEATING",
+                "\u0394t <-1\u2103"
+            ]
+        ],
+        "searchable_text": "Mode \u0394t=RT-ST | COOLING \u0394t >1\u2103 | FAN -1\u2103\u2264\u0394t\u2264 1\u2103 | HEATING \u0394t <-1\u2103"
+    }
+]
